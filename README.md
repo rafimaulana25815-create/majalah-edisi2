@@ -1,0 +1,1 @@
+# majalah-edisi2
